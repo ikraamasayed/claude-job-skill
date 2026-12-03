@@ -168,7 +168,7 @@ Good targets by company type:
 **If user is also looking abroad**, additionally search:
 
 - Arbeitnow, Relocate.me, Jaabz (visa-sponsorship confirmed platforms)
-- Country-specific boards (Seek for Australia, StepStone for Germany, Reed for UK, Bayt for UAE)
+- Country-specific boards (Seek for Australia,UAE,Saudi-Arab,Qatar, StepStone for Germany, Reed for UK, Bayt for UAE)
 - Use the same search patterns but with the target country
 
 #### Result Format (CRITICAL)
